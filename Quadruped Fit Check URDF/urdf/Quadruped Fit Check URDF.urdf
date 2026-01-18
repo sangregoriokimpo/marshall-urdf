@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Quadruped Fit Check URDF">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="4.00687317087934E-11 6.73090099901738E-11 0.0480175530407711"
+        rpy="0 0 0" />
+      <mass
+        value="1.79725387203301" />
+      <inertia
+        ixx="0.00449926803167582"
+        ixy="-6.43418425765474E-06"
+        ixz="-1.70529584475345E-12"
+        iyy="0.00475577319324374"
+        iyz="-2.77750190487514E-12"
+        izz="0.00795702600066995" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="LH_shoulder_link">
+    <inertial>
+      <origin
+        xyz="0.0188418638577176 -3.55009764195502E-06 -0.00202846706359478"
+        rpy="0 0 0" />
+      <mass
+        value="0.395347490910737" />
+      <inertia
+        ixx="0.000260899768028907"
+        ixy="4.39581894106427E-09"
+        ixz="-6.64268254748562E-07"
+        iyy="0.000204975618064174"
+        iyz="-4.28438797247661E-09"
+        izz="0.000326937837740537" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LH_shoulder_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LH_shoulder_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="LH_shoulder_joint"
+    type="continuous">
+    <origin
+      xyz="0.2015 -0.0465000000000036 0.0499999999999954"
+      rpy="1.5707963267949 0 3.14159265358979" />
+    <parent
+      link="base_link" />
+    <child
+      link="LH_shoulder_link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link
+    name="LH_leg_link">
+    <inertial>
+      <origin
+        xyz="-0.0405470898890105 -0.00522438448307339 0.052781850205258"
+        rpy="0 0 0" />
+      <mass
+        value="0.635049114633087" />
+      <inertia
+        ixx="0.000394235640585073"
+        ixy="-0.000153621886486771"
+        ixz="-4.27234088138596E-07"
+        iyy="0.00157053062429969"
+        iyz="7.50678367953774E-09"
+        izz="0.00193035499793831" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LH_leg_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LH_leg_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="LH_leg_joint"
+    type="continuous">
+    <origin
+      xyz="0 0 -0.028"
+      rpy="-3.14159265358979 0 1.69798793331949" />
+    <parent
+      link="LH_shoulder_link" />
+    <child
+      link="LH_leg_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="LH_foot_link">
+    <inertial>
+      <origin
+        xyz="-0.0692378216490473 -0.0825211564138634 0.0234994561291568"
+        rpy="0 0 0" />
+      <mass
+        value="0.165077683674415" />
+      <inertia
+        ixx="0.000383707119645582"
+        ixy="-0.00030727084366376"
+        ixz="-1.72050796869955E-06"
+        iyy="0.000275433973541779"
+        iyz="-2.05079481881008E-06"
+        izz="0.000655640442990466" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LH_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LH_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="LH_foot_joint"
+    type="continuous">
+    <origin
+      xyz="-0.183505578631757 -0.0234670537354897 0.0430000000000284"
+      rpy="0 0 -0.745473019472566" />
+    <parent
+      link="LH_leg_link" />
+    <child
+      link="LH_foot_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="RH_shoulder_link">
+    <inertial>
+      <origin
+        xyz="0.0196171879441158 5.44562166124307E-08 -0.00176769022162721"
+        rpy="0 0 0" />
+      <mass
+        value="0.379824087445153" />
+      <inertia
+        ixx="0.000257173668213122"
+        ixy="-5.49687422747991E-10"
+        ixz="-6.55555045033271E-07"
+        iyy="0.000201262235483525"
+        iyz="3.98513394021788E-10"
+        izz="0.000319606096196267" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RH_shoulder_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RH_shoulder_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RH_shoulder_joint"
+    type="continuous">
+    <origin
+      xyz="0.201500000000003 0.0464999999999964 0.0499999999999955"
+      rpy="-1.5707963267949 0 3.14159265358979" />
+    <parent
+      link="base_link" />
+    <child
+      link="RH_shoulder_link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link
+    name="RH_leg_link">
+    <inertial>
+      <origin
+        xyz="0.0316580195676637 -0.0262929921378298 0.00978185020523822"
+        rpy="0 0 0" />
+      <mass
+        value="0.635049114632923" />
+      <inertia
+        ixx="0.000877467337432525"
+        ixy="0.00060345989164241"
+        ixz="-3.87173118695356E-07"
+        iyy="0.00108729892745202"
+        iyz="-2.24571088312943E-07"
+        izz="0.00193035499793811" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RH_leg_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RH_leg_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RH_leg_joint"
+    type="continuous">
+    <origin
+      xyz="0 0 -0.0710000000000305"
+      rpy="3.14159265358979 0 0.872664625997167" />
+    <parent
+      link="RH_shoulder_link" />
+    <child
+      link="RH_leg_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="RH_foot_link">
+    <inertial>
+      <origin
+        xyz="-0.0692378198955992 -0.0825211549851838 0.023499456430177"
+        rpy="0 0 0" />
+      <mass
+        value="0.165077678740678" />
+      <inertia
+        ixx="0.000383707099161625"
+        ixy="-0.000307270820527385"
+        ixz="-1.72050792605267E-06"
+        iyy="0.000275433947382"
+        iyz="-2.05079477234579E-06"
+        izz="0.000655640396359007" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RH_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RH_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RH_foot_joint"
+    type="continuous">
+    <origin
+      xyz="0.141718221977012 -0.118915707792009 0"
+      rpy="0 0 1.57079632679489" />
+    <parent
+      link="RH_leg_link" />
+    <child
+      link="RH_foot_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="LF_shoulder_link">
+    <inertial>
+      <origin
+        xyz="0.0188418638577176 -3.55009764262809E-06 -0.00202846706359516"
+        rpy="0 0 0" />
+      <mass
+        value="0.395347490910736" />
+      <inertia
+        ixx="0.000260899768028907"
+        ixy="4.39581894112221E-09"
+        ixz="-6.64268254748639E-07"
+        iyy="0.000204975618064174"
+        iyz="-4.28438797245609E-09"
+        izz="0.000326937837740537" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LF_shoulder_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LF_shoulder_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="LF_shoulder_joint"
+    type="continuous">
+    <origin
+      xyz="-0.2015 -0.0464999999999952 0.0499999999999953"
+      rpy="-1.57079632679489 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="LF_shoulder_link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link
+    name="LF_leg_link">
+    <inertial>
+      <origin
+        xyz="0.0313425855028937 -0.0262488671315219 0.00978185020522747"
+        rpy="0 0 0" />
+      <mass
+        value="0.635049114633087" />
+      <inertia
+        ixx="0.000876164592707224"
+        ixy="0.000598527173988222"
+        ixz="2.84285451887535E-07"
+        iyy="0.00108860167217754"
+        iyz="-3.19009560536272E-07"
+        izz="0.00193035499793831" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LF_leg_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LF_leg_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="LF_leg_joint"
+    type="continuous">
+    <origin
+      xyz="0 0 -0.0710000000000327"
+      rpy="3.14159265358979 0 0.872664625997166" />
+    <parent
+      link="LF_shoulder_link" />
+    <child
+      link="LF_leg_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="LF_foot_link">
+    <inertial>
+      <origin
+        xyz="-0.0692378212727982 -0.0825211560932886 0.0234994562243283"
+        rpy="0 0 0" />
+      <mass
+        value="0.165077682568949" />
+      <inertia
+        ixx="0.000383707114961402"
+        ixy="-0.000307270838567716"
+        ixz="-1.72050761137841E-06"
+        iyy="0.000275433968003695"
+        iyz="-2.05079449883917E-06"
+        izz="0.000655640432769437" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LF_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/LF_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="LF_foot_joint"
+    type="continuous">
+    <origin
+      xyz="0.14172 -0.11892 0"
+      rpy="0 0 1.5708" />
+    <parent
+      link="LF_leg_link" />
+    <child
+      link="LF_foot_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="RF_shoulder_link">
+    <inertial>
+      <origin
+        xyz="-0.0196171879441115 5.44562250223701E-08 0.00176769022162717"
+        rpy="0 0 0" />
+      <mass
+        value="0.379824087445153" />
+      <inertia
+        ixx="0.000257173668213122"
+        ixy="5.49687422558027E-10"
+        ixz="-6.55555045033207E-07"
+        iyy="0.000201262235483524"
+        iyz="-3.98513393921347E-10"
+        izz="0.000319606096196267" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RF_shoulder_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RF_shoulder_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RF_shoulder_joint"
+    type="continuous">
+    <origin
+      xyz="-0.201499999999996 0.0465000000000038 0.0499999999999887"
+      rpy="1.5707963267949 0 -3.14159265358979" />
+    <parent
+      link="base_link" />
+    <child
+      link="RF_shoulder_link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link
+    name="RF_leg_link">
+    <inertial>
+      <origin
+        xyz="0.031658019567664 -0.0262929921378305 0.00978185020523768"
+        rpy="0 0 0" />
+      <mass
+        value="0.635049114632923" />
+      <inertia
+        ixx="0.000877467337432524"
+        ixy="0.000603459891642411"
+        ixz="-3.87173118692641E-07"
+        iyy="0.00108729892745203"
+        iyz="-2.24571088314583E-07"
+        izz="0.00193035499793811" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RF_leg_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RF_leg_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RF_leg_joint"
+    type="continuous">
+    <origin
+      xyz="0 0 0.07100000000003"
+      rpy="0 0 -0.872664625997167" />
+    <parent
+      link="RF_shoulder_link" />
+    <child
+      link="RF_leg_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="RF_foot_link">
+    <inertial>
+      <origin
+        xyz="0.224239376962198 -0.18815352768761 0.0234994564301774"
+        rpy="0 0 0" />
+      <mass
+        value="0.165077678740678" />
+      <inertia
+        ixx="0.000275433947382002"
+        ixy="0.000307270820527385"
+        ixz="2.05079477234636E-06"
+        iyy="0.000383707099161621"
+        iyz="-1.72050792605316E-06"
+        izz="0.000655640396359005" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RF_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Quadruped Fit Check URDF/meshes/RF_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RF_foot_joint"
+    type="continuous">
+    <origin
+      xyz="0.14172 -0.11892 0"
+      rpy="0 0 1.5708" />
+    <parent
+      link="RF_leg_link" />
+    <child
+      link="RF_foot_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+</robot>
